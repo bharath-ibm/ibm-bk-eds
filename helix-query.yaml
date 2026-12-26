@@ -10,10 +10,11 @@ indices:
       - '/**.json'
       - '/nav'
       - '/footer'
+      - '/fragments/**'
       - '/fragments/**/**'
     target: /query-index.json
     properties:
-      page-path:
+      test-page-path:
         select: none
         value: '"Test Page Path: " + path'
       lastModified:
