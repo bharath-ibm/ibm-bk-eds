@@ -10,9 +10,13 @@ indices:
       - '/**.json'
       - '/nav'
       - '/footer'
+      - '/fragments/**'
       - '/fragments/**/**'
     target: /query-index.json
     properties:
+      test-page-path:
+        select: none
+        value: '"Test Page Path: " + path'
       lastModified:
         select: none
         value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")
