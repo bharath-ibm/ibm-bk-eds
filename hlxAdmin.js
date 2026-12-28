@@ -61,7 +61,7 @@ const operations = {
     });
 
     // eslint-disable-next-line no-console
-    console.log(`✅ ${config.description} for ${path}:`, response.data);
+    console.log(`✅ ${config.description} for ${path}:`, JSON.stringify(response.data, null, 2));
   } catch (err) {
     // eslint-disable-next-line no-console
     console.error(`❌ Failed to ${operation} ${path}:`, err.response?.data || err.message);
